@@ -1,0 +1,22 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "Willow",
+  "slug": "willow",
+  "repo": "professor-ori-willow",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 1,
+  "active_days": 1,
+  "first_seen": "2026-04-11T01:06:14.982000+00:00",
+  "last_seen": "2026-04-11T01:06:14.982000+00:00",
+  "top_channels": [
+    {
+      "channel": "general",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/willow?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.550873+00:00"
+}
